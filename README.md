@@ -64,4 +64,4 @@ python scripts/eval.py --turn-delay 3 --conv-delay 5   # all 10 conversations
 ~/Desktop/SHL-gemini   ← Gemini version (port 8002)  ← use this to submit
 ```
 
-See `SUBMISSION_CHECKLIST.md` for full submission steps.
+Deploy to Render with `GEMINI_API_KEY` set in environment variables (see `render.yaml`).
